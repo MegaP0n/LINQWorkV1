@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LINQWork", "LINQWork\LINQWork.csproj", "{661B2C6F-3885-4D4B-8BFC-2BEEBAE55FC1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Info", "ClassLibrary1\Info.csproj", "{CB019AED-FCE6-443E-B53A-C4D544F7DA57}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Options", "Options\Options.csproj", "{3A12047E-1E1D-465D-BF68-2FF6DC1453FD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{661B2C6F-3885-4D4B-8BFC-2BEEBAE55FC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{661B2C6F-3885-4D4B-8BFC-2BEEBAE55FC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{661B2C6F-3885-4D4B-8BFC-2BEEBAE55FC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{661B2C6F-3885-4D4B-8BFC-2BEEBAE55FC1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CB019AED-FCE6-443E-B53A-C4D544F7DA57}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CB019AED-FCE6-443E-B53A-C4D544F7DA57}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CB019AED-FCE6-443E-B53A-C4D544F7DA57}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CB019AED-FCE6-443E-B53A-C4D544F7DA57}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3A12047E-1E1D-465D-BF68-2FF6DC1453FD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3A12047E-1E1D-465D-BF68-2FF6DC1453FD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3A12047E-1E1D-465D-BF68-2FF6DC1453FD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3A12047E-1E1D-465D-BF68-2FF6DC1453FD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {172FC776-4BCD-44A0-BA18-221686243437}
+	EndGlobalSection
+EndGlobal
